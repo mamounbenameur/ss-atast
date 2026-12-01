@@ -21,7 +21,7 @@ export const FIREBASE_CONFIG = {
 //    because the database rules use it to decide who may write for which club.
 //    Leave managerEmail empty ('') for a club that has no manager yet.
 export const CLUBS = [
-  { id: 'c1', name: 'ATAST Club UPSAT Sousse', color: '#3D6BF0', managerName: 'Hassen Ammara',     managerEmail: 'kalifameriam12@gmail.com' },
+  { id: 'c1', name: 'ATAST Club UPSAT Sousse', color: '#3D6BF0', managerName: 'Hassen Ammara',     managerEmail: 'amarahassen222@gmail.com' },
   { id: 'c2', name: 'ATAST Club ISSATSO',      color: '#C6438E', managerName: 'Abderrahman Limem', managerEmail: 'limemabderrahman@gmail.com' },
   { id: 'c3', name: 'ATAST Club ISIMM',        color: '#2E9B5C', managerName: 'Bouajila Yosr',     managerEmail: 'bouajilayosr@gmail.com' },
   { id: 'c10', name: 'ATAST Club ISIMA',       color: '#8D5A3B', managerName: 'Lina Boubaker',     managerEmail: 'linaboubaker2006@gmail.com' },
